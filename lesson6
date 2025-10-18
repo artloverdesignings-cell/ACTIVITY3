@@ -1,0 +1,183 @@
+<DocTYPE html>
+<html>
+
+<head>
+<meta charset="utf-8">
+<ttle>Mount Caramel Book Club </ttle>
+<link rel="stylesheet" herf="style.css" type="text/css">
+
+</head>
+
+<body>
+   <div Class="grid container"></div>
+
+<!--Headig-->
+<header>
+<h1>
+    Mount caramel Book Club
+</h1>
+ <img src="https://www.google.com/imgres?q=books&imgurl=https%3A%2F%2Fcdn.pixabay.com%2Fphoto%2F2016%2F10%2F26%2F10%2F05%2Fbook-1771073_1280.jpg&imgrefurl=https%3A%2F%2Fpixabay.com%2Fimages%2Fsearch%2Fbooks%2F&docid=6B29tJlohEhJiM&tbnid=s9YasK0Zkv2XgM&vet=12ahUKEwism_To9oeQAxXRg_0HHUJhHd0QM3oECBgQAA..i&w=1280&h=853&hcb=2&ved=2ahUKEwism_To9oeQAxXRg_0HHUJhHd0QM3oECBgQAA"
+ alt="list of books" width="300">
+</header>
+<!--navbar-->
+<nav>
+   <u1>
+   <li><a herf="index.html">home</a></li>
+   <li><a  herf="https://www.bing.com/images/search?q=McLaren+F1+Pink&mmreqh=6%2bHiVkPgbNfnBqaSXgKzq9l1LPKV%2f1zKzQtr8PZ%2bXVs%3d&form=IDINTS&first=1&cw=1513&ch=746" target="_blank">online</a>
+               Resources </a> </li>
+      <li><a herf="#">  Reading group </a> </li>
+             <li><a herf="#">  contacat us </a> </li>     
+   </u1>
+</nav>
+<!--Intro-->  
+<div id="intro">
+
+<h2>Welcome to the Mount caramel book club </h1>
+<p> The Mount caramel Book club is an online Community readers in Mount caramel School</p>
+</div>
+<!--mainSection-->
+<div id="mainSection"></div>
+
+
+<!--coontent-1-->
+<div class="main-Section-content"></div>
+   <h2>Meet our teachers</h2>
+<div id="teachers">
+<div id="teachers-info">
+</div>
+
+
+<img src="https://www.youtube.com/watch?v=-YlmnPh-6rE&list=RDMM&index=2">
+         alt="teacher1" width="100"
+</div>
+<div>
+   <h3>Miss.Emma</h3>
+   <p>She teacher elementry school kids. She has bachelors Degree in elementry school
+   </p>
+</div>
+</div>
+    <div id="teachers-info">
+   <div>
+      <img src="https://www.youtube.com/watch?v=-YlmnPh-6rE&list=RDMM&index=2">
+         alt="teacher1" width="100"
+</div>
+<div>
+   <h3>Miss.caroline</h3>
+   <p>She teachers secondry school and high school kids.she has a <i> Masters of arts </p> </i>
+</div>
+    </div>
+   </div>
+ <!--Content-2-->
+ <div id="Book-review" class="main-Section-content">
+   <h2>Book-reviews</h2>
+   <h3>Alicein the Wondeland</h3>
+   <p><strong>Amit:</strong><q> I loved reading this book. a must read for everyone</q></p>
+   <p><strong>Sekhar:</strong><q> I really enoyed this book</q></p>
+ </div>
+ <!--content-3(Video-section)-->
+ <div id="Videdo" Class="Main-section-content">
+<h2>Related Video </h2>
+<div>
+   <Video width="400" height="218" control autoplay>
+   <Sources
+   src="https://www.youtube.com/watch?v=XNRiPYMfS7Q&list=RDXNRiPYMfS7Q&start_radio=1"></Sources>
+   </Video>
+   <iframe width="400" height="218" src="https://www.youtube.com/watch?v=nkjEQ5QORuE&list=RDnkjEQ5QORuE&start_radio=1&rv=k5uayenx6oU"></iframe>
+   title="youtube video player"</iframe>
+</div>
+</div>
+ <!--content-3(Video-section)-->
+ <div id="Main-section-content"></div>
+ <h2>Opening timings</h2>
+ <table>
+   <tr>
+      <th>Monday</th>
+      <td>11am-3am</td>
+  
+       </tr>
+    <tr>
+       <th>Tuesday</th>
+      <td>11am-3am</td>
+       </tr>
+    <tr>
+       <th>Wednesday</th>
+      <td>11am-3am</td>
+       </tr>
+    <tr>
+       <th>Thursday</th>
+      <td>11am-3am</td>
+       </tr>
+    <tr>
+       <th>Friday</th>
+      <td>11am-1am</td>
+        </tr>
+    <tr>
+       <th>Saturday</th>
+      <td>11am-1am</td>
+        </tr>
+    <tr>
+       <th>sunday</th>
+      <td>Closed</td>
+    </tr>
+ </table>
+</div>
+</div>
+<!--Bestseller- setion -->
+<div id="--Bestseller-"></div>
+<h2>--Bestseller-</h2>
+<o1>
+   <li><b>Charlie and the cholate Factory</b>by<em>Rolad Dhal</em></li>
+   <li><b>The cat in hat</b><em> dr seuss</em></li>
+   <li><b>the little prince</b><em>Antoine de saint</em></li>
+   <li><b>Where the wild thing are</b><em>Maurice sendak</em></li>
+   </o1>
+</div>
+  
+<footer>
+   <p><span>contact us: </span>Mrs.caroline</p>
+   <p><span>No:</span>+1124533</p>
+   <adresss> 36main plam street, delhi-36035 </adresss>
+</footer>
+<button>Enquirey</button>
+</div>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+
+</html>
